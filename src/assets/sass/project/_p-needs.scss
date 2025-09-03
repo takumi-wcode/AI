@@ -1,0 +1,109 @@
+@use "global" as *;
+
+.p-needs {
+  padding-block-end: rem(50);
+  @include mq("m") {
+    padding-block-end: rem(58);
+  }
+}
+.p-needs__icon-r {
+  background: url("../img/fv-icon-right.webp") no-repeat center / contain;
+  width: rem(102);
+  height: rem(161);
+  position: absolute;
+  top: rem(-38.17);
+  right: rem(7);
+  @include mq("m") {
+    width: rem(342);
+    height: rem(568);
+    top: rem(120);
+    right: rem(-318);
+  }
+}
+.p-needs-icon-l {
+  background: url("../img/fv-icon-left.webp") no-repeat center / contain;
+  width: rem(102);
+  height: rem(161);
+  position: absolute;
+  top: rem(-37.17);
+  left: rem(7);
+  @include mq("m") {
+    width: rem(362);
+    height: rem(574);
+    top: rem(115);
+    left: rem(-318);
+  }
+}
+.p-needs__content {
+  position: relative;
+  background: url("../img/fv-yellow-bg.webp") no-repeat center / contain;
+  width: rem(338);
+  height: rem(425);
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  @include mq("m") {
+    width: rem(502);
+    height: rem(630);
+  }
+}
+.p-needs__heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-block-start: rem(120);
+  @include mq("m") {
+    margin-block-start: rem(176);
+  }
+}
+
+.p-needs__heading-logo {
+  width: rem(40);
+  margin-inline-end: rem(5);
+  @include mq("m") {
+    margin-inline-end: rem(5);
+    width: rem(57);
+  }
+}
+.p-needs__heading-title {
+  width: rem(144);
+  @include mq("m") {
+    width: rem(204);
+  }
+}
+
+.p-needs__heading-text {
+  font-size: rem(16);
+  font-weight: 900;
+  line-height: 1.8;
+  letter-spacing: rem(0.8);
+  translate: 0 rem(6);
+  @include mq("m") {
+    font-size: rem(24);
+    letter-spacing: rem(1.2);
+    translate: rem(8) rem(6);
+  }
+}
+.p-needs__lead {
+  font-size: rem(22);
+  font-weight: 700;
+  line-height: 1.8;
+  letter-spacing: rem(1.1);
+  margin-block-start: rem(12);
+  @include mq("m") {
+    font-size: rem(32);
+    letter-spacing: rem(1.6);
+    margin-block-start: rem(18);
+    padding-inline-start: rem(3);
+  }
+}
+
+.p-needs__detail {
+  letter-spacing: rem(0.8);
+  @include mq("m") {
+    margin-block-start: rem(12);
+    padding-inline-start: rem(3);
+  }
+}

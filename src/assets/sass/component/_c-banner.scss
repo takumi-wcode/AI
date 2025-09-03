@@ -1,0 +1,94 @@
+@use "global" as *;
+
+.c-banner {
+  display: flex;
+  flex-direction: column;
+}
+.c-banner__info {
+  text-align: center;
+  font-size: rem(16);
+  font-weight: 700;
+  letter-spacing: rem(0.8);
+  color: $main-color-5;
+  line-height: 1;
+  padding-left: rem(10);
+}
+.c-banner__info-icon-l {
+  translate: rem(-4) rem(2);
+}
+.c-banner__info-icon-r {
+  translate: rem(4) rem(2);
+}
+.c-banner__info--bold {
+  font-size: rem(24);
+  font-weight: 900;
+  letter-spacing: rem(1.2);
+}
+.c-banner__info--medium {
+  font-size: rem(20);
+  letter-spacing: rem(1);
+}
+.c-banner__body {
+  background: $main-color-6;
+  border-radius: 8px;
+  padding-block: rem(14) rem(8);
+  padding-inline: rem(9) rem(14);
+}
+.c-banner__text-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-inline: auto;
+  gap: 10px;
+  color: $main-color-5;
+  font-weight: 700;
+  background: $base-color-1;
+  padding-inline: rem(18) rem(18);
+  border-radius: rem(42.889);
+  padding-block: rem(5) rem(5);
+}
+.c-banner__text-1-main {
+  font-size: rem(16);
+  line-height: 1.3;
+  letter-spacing: rem(0.8);
+}
+.c-banner__text-1-bold {
+  font-size: rem(32);
+  line-height: 1;
+  letter-spacing: rem(3.2);
+}
+.c-banner__text-1-icon {
+  height: rem(30);
+  margin-inline-start: rem(-15);
+  translate: 0 rem(7);
+}
+
+.c-banner__text-2 {
+  margin-block-start: rem(6);
+  text-align: center;
+  font-weight: 700;
+  line-height: 1;
+  font-size: rem(16);
+  letter-spacing: rem(1.6);
+  color: $color-2;
+  svg {
+    translate: 0 rem(4);
+  }
+  @include mq("m") {
+    margin-block-start: rem(4);
+  }
+}
+.c-banner__text-2--bold {
+  font-size: rem(20);
+  letter-spacing: rem(2);
+}
+.c-banner__text-3 {
+  font-size: rem(16);
+  margin-block-start: rem(9);
+  padding-inline-start: rem(7);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: rem(0.8);
+  color: $color-2;
+  line-height: 1;
+}

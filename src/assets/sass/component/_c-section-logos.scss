@@ -1,0 +1,37 @@
+@use "global" as *;
+
+.c-section-logos {
+  display: flex;
+  align-items: center;
+  gap: rem(4);
+  letter-spacing: rem(0.8);
+  justify-content: center;
+  @include mq("m") {
+    gap: rem(6);
+  }
+}
+.c-section-logos__logo {
+  aspect-ratio: 1;
+  width: rem(40);
+
+  @include mq("m") {
+    width: rem(50);
+  }
+}
+.c-section-logos__title {
+  width: rem(144);
+  @include mq("m") {
+    width: rem(179);
+  }
+}
+.c-section-logos__text {
+  margin-block-start: rem(11);
+  font-weight: 900;
+  line-height: 1.8;
+  letter-spacing: rem(0.8);
+  font-family: $font-family-en;
+  @include mq("m") {
+    font-size: rem(24);
+    letter-spacing: rem(1.2);
+  }
+}

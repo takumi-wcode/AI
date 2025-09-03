@@ -1,0 +1,133 @@
+@use "global" as *;
+
+.c-cta__text {
+  position: relative;
+  font-size: rem(22);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: rem(1.1);
+  color: $color-2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: rem(8);
+  padding-inline-start: rem(18);
+  &::before {
+    content: "";
+    position: absolute;
+    background: url("../img/cta-deco-l.webp") no-repeat center/ contain;
+    width: rem(15);
+    height: rem(26.667);
+    left: rem(61);
+    top: rem(-3);
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("../img/cta-deco-r.webp") no-repeat center/ contain;
+    width: rem(15);
+    height: rem(26.667);
+    right: rem(52);
+    top: rem(-3);
+  }
+  @include mq("m") {
+    font-size: rem(26.667);
+    letter-spacing: rem(1.333);
+    column-gap: rem(9);
+    padding-inline-start: rem(20);
+    &::before {
+      width: rem(17);
+      height: rem(32);
+      left: rem(72);
+      top: rem(0);
+    }
+    &::after {
+      width: rem(17);
+      height: rem(32);
+      right: rem(64);
+      top: rem(0);
+    }
+  }
+}
+.c-cta__text-1 {
+  translate: 0 rem(-7);
+  width: rem(9.205);
+  height: rem(26.778);
+  @include mq("m") {
+    width: rem(11);
+    height: rem(32);
+  }
+}
+.c-cta__button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: rem(20);
+  color: $main-color-5;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: rem(1);
+  padding-block-start: rem(20);
+  padding-block-end: rem(9);
+  padding-inline-start: rem(44);
+  border-radius: 8px;
+  background: $color-2;
+  transition: background 0.2s;
+  box-shadow: 0px 3.347px 3.347px 0px rgba(0, 0, 0, 0.25);
+  &::before {
+    content: "";
+    position: absolute;
+    background: url("../img/cta-icon-outline.webp") no-repeat center/ contain;
+    width: rem(23.431);
+    height: rem(32.635);
+    top: 50%;
+    left: rem(27);
+    translate: 0 -50%;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("../img/cta-icon-inline.webp") no-repeat center/ contain;
+    width: rem(13.389);
+    height: rem(10.042);
+    top: rem(30);
+    left: rem(32);
+  }
+  @include mq("m") {
+    font-size: rem(24);
+    letter-spacing: rem(1.2);
+    padding-block-start: rem(23);
+    padding-block-end: rem(12);
+    padding-inline-start: rem(50);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    &::before {
+      width: rem(28);
+      height: rem(39);
+      top: 50%;
+      left: rem(32);
+      translate: 0 -50%;
+    }
+    &::after {
+      width: rem(16);
+      height: rem(12);
+      top: rem(38);
+      left: rem(37);
+    }
+  }
+
+  @media (any-hover: hover) {
+    &:hover {
+      background: $main-color-2;
+    }
+  }
+}
+.c-cta__button--large {
+  margin-inline-end: rem(4);
+  font-size: rem(33);
+  letter-spacing: rem(1.65);
+  @include mq("m") {
+    font-size: rem(40);
+    letter-spacing: rem(2);
+  }
+}

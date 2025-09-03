@@ -1,0 +1,11 @@
+@use "global" as *;
+.c-content-supplement {
+  font-size: rem(18);
+  font-weight: 700;
+  line-height: 1.8;
+  letter-spacing: rem(0.9);
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: rem(1);
+  }
+}

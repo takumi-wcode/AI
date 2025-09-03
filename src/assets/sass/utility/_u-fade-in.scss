@@ -1,0 +1,12 @@
+@use "global" as *;
+
+.u-fade-in-up {
+  opacity: 0;
+  translate: 0 20px;
+  transition: opacity 0.3s, translate 0.8s;
+}
+
+.u-is-in-view {
+  opacity: 1;
+  translate: 0 0;
+}

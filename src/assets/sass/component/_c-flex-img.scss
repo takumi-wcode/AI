@@ -1,0 +1,68 @@
+@use "global" as *;
+
+.c-flex-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  @include mq("m") {
+    column-gap: rem(10);
+  }
+}
+.c-flex-img--2 {
+  @include mq("m") {
+    column-gap: rem(0);
+  }
+}
+.c-flex-img__img {
+  img {
+    translate: 0 rem(16);
+    width: rem(94);
+  }
+  @include mq("m") {
+    img {
+      translate: 0 rem(0);
+      width: rem(105);
+    }
+  }
+}
+.c-flex-img__img--2 {
+  img {
+    translate: 0 rem(-3);
+    width: rem(120);
+  }
+  @include mq("m") {
+    img {
+      translate: 0 rem(5);
+      width: rem(131);
+      height: rem(171);
+    }
+  }
+}
+.c-flex-img__text {
+  text-align: center;
+  font-size: rem(18);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: rem(0.9);
+  background: url("../img/support-fukidashi.webp") no-repeat center center / contain;
+  width: rem(193);
+  height: rem(170);
+  padding-block-start: rem(38);
+  padding-inline-start: rem(24);
+
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: rem(1);
+    width: rem(217);
+    height: rem(191);
+    padding-block-start: rem(38);
+    padding-inline-start: rem(27);
+  }
+}
+.c-flex-img__text--2 {
+  margin-inline-start: rem(-13);
+  @include mq("m") {
+    margin-inline-start: rem(0);
+    translate: rem(-8) 0;
+  }
+}

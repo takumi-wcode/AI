@@ -1,0 +1,46 @@
+@use "global" as *;
+
+.c-claim-button {
+  border-radius: 8px;
+  background: linear-gradient(265deg, $main-color-6 2.64%, $main-color-5 81.03%);
+  padding-block-start: rem(5);
+  padding-inline: rem(24) rem(28);
+  text-align: center;
+  position: relative;
+  transition: background 0.2s;
+  @media (any-hover: hover) {
+    &:hover {
+      background: $main-color-2;
+    }
+  }
+}
+.c-claim-button__text1 {
+  position: absolute;
+  right: 53px;
+  top: rem(5);
+  font-size: rem(14);
+  line-height: 1;
+  letter-spacing: 0.8px;
+  color: $main-color-5;
+  border-radius: 9px;
+  background: #fff;
+  padding-block-start: rem(2);
+  padding-inline-end: rem(5);
+  padding-inline-start: rem(11);
+}
+.c-claim-button__text1--bold {
+  font-size: rem(16);
+  font-weight: 900;
+  letter-spacing: rem(0.8);
+}
+.c-claim-button__text2 {
+  padding-block-start: rem(23);
+  color: $color-2;
+  font-weight: 700;
+  letter-spacing: rem(0.8);
+  line-height: 1;
+}
+.c-claim-button__text2--bold {
+  font-size: rem(24);
+  letter-spacing: rem(1.2);
+}

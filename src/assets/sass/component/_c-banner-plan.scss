@@ -1,0 +1,177 @@
+@use "global" as *;
+
+.c-banner-plan {
+  display: flex;
+  flex-direction: column;
+}
+.c-banner-plan__info {
+  text-align: center;
+  font-size: rem(16);
+  font-weight: 700;
+  letter-spacing: rem(0.8);
+  color: $main-color-5;
+  line-height: 1;
+  @include mq("m") {
+  }
+}
+
+.c-banner-plan__info-icon-r {
+  translate: rem(4) rem(2);
+}
+.c-banner-plan__info--bold {
+  font-size: rem(24);
+  font-weight: 900;
+  letter-spacing: rem(1.2);
+}
+.c-banner-plan__info--medium {
+  font-size: rem(20);
+  letter-spacing: rem(1);
+}
+.c-banner-plan__body {
+  margin-block-start: rem(2);
+  background: $main-color-6;
+  border-radius: 8px;
+  padding-block-start: rem(14);
+  padding-block-end: rem(6);
+  padding-inline-start: rem(9);
+  padding-inline-end: rem(14);
+  @include mq("m") {
+    margin-block-start: rem(6);
+    padding-block-start: rem(19);
+    padding-block-end: rem(17);
+    padding-inline-start: rem(11);
+    padding-inline-end: rem(10);
+  }
+}
+.c-banner-plan__text-1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-inline: auto;
+  font-weight: 700;
+  background: $base-color-1;
+  border-radius: rem(42.889);
+  padding-block-start: rem(6);
+  padding-block-end: rem(4);
+  padding-inline-start: rem(4);
+  padding-inline-end: rem(14);
+  @include mq("m") {
+    padding-block-start: rem(8);
+    padding-block-end: rem(8);
+    padding-inline-start: rem(10);
+    padding-inline-end: rem(21);
+  }
+}
+
+.c-banner-plan__text-1-icon {
+  aspect-ratio: 1;
+  width: rem(43);
+  background: $main-color-3;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  @include mq("m") {
+    width: rem(72);
+  }
+}
+.c-banner-plan__text-1-text {
+  margin-block-start: rem(-8);
+  font-size: rem(14);
+  color: $color-2;
+  font-weight: 700;
+  letter-spacing: rem(0.7);
+}
+.c-banner-plan__text-1-img {
+  margin-block-start: rem(-8);
+  width: rem(13.453);
+  height: rem(14.333);
+  @include mq("m") {
+    width: rem(22.542);
+    height: rem(24.018);
+  }
+}
+.c-banner-plan__text-1-main {
+  color: $main-color-5;
+  font-size: rem(14);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: rem(0.7);
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: rem(2);
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
+  }
+}
+.c-banner-plan__text-1-bold {
+  color: $main-color-5;
+  font-size: rem(24);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: rem(2.4);
+  @include mq("m") {
+    font-size: rem(32);
+    letter-spacing: rem(3.2);
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
+  }
+}
+.c-banner-plan__text-1-deco {
+  height: rem(20);
+  margin-inline-start: rem(-10);
+  translate: 0 rem(2);
+  @include mq("m") {
+    height: rem(30);
+    margin-inline-start: rem(-10);
+    translate: 0 rem(6);
+  }
+}
+
+.c-banner-plan__text-2 {
+  margin-block-start: rem(6);
+  text-align: center;
+  font-weight: 700;
+  line-height: 1;
+  font-size: rem(16);
+  letter-spacing: rem(1.6);
+  color: $color-2;
+  padding-inline-start: rem(4);
+  svg {
+    translate: 0 rem(4);
+  }
+  @include mq("m") {
+    margin-block-start: rem(21);
+    svg {
+      width: 12px;
+      height: 36px;
+      flex-shrink: 0;
+      translate: rem(-1) 0;
+    }
+  }
+}
+.c-banner-plan__text-2--bold {
+  font-size: rem(20);
+  letter-spacing: rem(2);
+  @include mq("m") {
+    font-size: rem(32);
+    letter-spacing: rem(3.2);
+  }
+}
+.c-banner-plan__text-3 {
+  margin-block-start: rem(9);
+  padding-inline-start: rem(10);
+  font-size: rem(16);
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: rem(0.8);
+  color: $color-2;
+  line-height: 1;
+  @include mq("m") {
+    margin-block-start: rem(17);
+    padding-inline-start: rem(5);
+    font-size: rem(28);
+    letter-spacing: rem(1.4);
+  }
+}

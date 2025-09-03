@@ -1,0 +1,102 @@
+@use "global" as *;
+
+.p-message {
+  padding-block-start: rem(51);
+  padding-block-end: rem(47);
+  background: $main-color-2;
+  @include mq("m") {
+    padding-block-start: rem(104);
+    padding-block-end: rem(102);
+  }
+}
+.p-message__inner {
+  padding-inline: rem(40);
+  @include mq("m") {
+    padding-inline: rem(40);
+  }
+}
+.p-message__content {
+  display: flex;
+  flex-direction: column-reverse;
+  row-gap: rem(16);
+  max-width: 500px;
+  margin-inline: auto;
+  @include mq("m") {
+    max-width: 1000px;
+    flex-direction: row;
+    justify-content: center;
+    column-gap: rem(59);
+  }
+}
+
+.p-message__content-lead-title {
+  font-size: rem(18);
+  font-weight: 700;
+  letter-spacing: rem(1.8);
+  text-align: center;
+  @include mq("m") {
+    margin-block-start: rem(13);
+    font-size: rem(32);
+    line-height: 1;
+    letter-spacing: rem(3.2);
+    text-align: left;
+  }
+}
+.p-message__content-lead-title--small {
+  @include mq("m") {
+    font-size: rem(24);
+    letter-spacing: rem(2.4);
+  }
+}
+.p-message__content-lead-subtitle {
+  margin-block-start: rem(-6);
+  @include mq("m") {
+    margin-block-start: rem(10);
+  }
+}
+.p-message__content-lead-subtitle--small {
+  display: inline-block;
+  font-size: rem(16.154);
+  font-weight: 700;
+  letter-spacing: rem(0.808);
+  translate: rem(2) rem(5);
+  @include mq("m") {
+    font-size: rem(24);
+    line-height: 1;
+    letter-spacing: rem(1.2);
+    translate: rem(-1) rem(5);
+  }
+}
+.p-message__content-lead-subtitle--bold {
+  display: inline-block;
+  font-size: rem(20);
+  font-weight: 700;
+  letter-spacing: rem(1);
+  translate: rem(-2) rem(5);
+  @include mq("m") {
+    font-size: rem(32);
+    line-height: 1;
+    letter-spacing: rem(1.6);
+    translate: rem(-6) rem(5);
+  }
+}
+.p-message__content-lead-text {
+  margin-block-start: rem(27);
+  letter-spacing: rem(0.8);
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: rem(1);
+    padding-inline-end: rem(22);
+  }
+}
+.p-message__content-logo {
+  text-align: center;
+  img {
+    width: rem(138);
+  }
+  @include mq("m") {
+    img {
+      width: rem(353);
+    }
+  }
+}

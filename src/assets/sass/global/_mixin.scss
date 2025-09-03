@@ -1,0 +1,13 @@
+@use "sass:map";
+@use "variables" as *;
+
+// ブレークポイント
+@mixin mq($breakpoint: "pc") {
+  @media #{map.get($breakpoints, $breakpoint)} {
+    @content;
+  }
+}
+// Z-index管理
+@mixin layer($name) {
+  z-index: map.get($layer, $name);
+}

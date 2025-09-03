@@ -1,0 +1,69 @@
+@use "global" as *;
+
+.p-header {
+  position: fixed;
+  @include layer(header);
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  background: $base-color-1;
+}
+.p-header__inner {
+  padding-block: cal-clamp(8, 22);
+  align-items: center;
+  max-width: calc(1249px + 20px * 2);
+  padding-block: 15px;
+  padding-inline: 20px;
+  margin-inline: auto;
+  @include mq("xl") {
+    display: grid;
+    grid-template-columns: 291px 1fr;
+    padding-block: 22px 16px;
+  }
+}
+.p-header__logo {
+  @include mq("xl") {
+    padding-inline-start: 54px;
+  }
+}
+.p-header__logo-link {
+  display: flex;
+  gap: cal-clamp(4, 8);
+}
+.p-header__logo-l {
+  width: 40px;
+  @include mq("ml") {
+    width: 50px;
+  }
+}
+.p-header__logo-r {
+  width: 145px;
+  @include mq("ml") {
+    width: 179px;
+  }
+}
+.p-header__nav {
+  display: none;
+  @include mq("xl") {
+    justify-content: end;
+    display: flex;
+    gap: cal-clamp(20, 40);
+  }
+}
+.p-header__list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  li {
+    font-size: rem(16);
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    transition: color 0.2s;
+    @media (any-hover: hover) {
+      &:hover {
+        color: $main-color-5;
+      }
+    }
+  }
+}

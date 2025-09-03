@@ -1,0 +1,240 @@
+@use "global" as *;
+
+.p-contact {
+  padding-block-start: rem(55);
+  padding-block-end: rem(47);
+  background: $base-color--2;
+  overflow-x: hidden;
+  @include mq("m") {
+    padding-block-start: rem(102);
+    padding-block-end: rem(102);
+    background: $base-color-1;
+  }
+}
+
+.p-contact_content {
+  max-width: 500px;
+  margin-inline: auto;
+  @include mq("m") {
+    max-width: calc(700px + 100px * 2);
+    padding-block-start: rem(57);
+    padding-block-end: rem(50);
+    padding-inline: rem(100);
+    border-radius: 8px;
+    background: $base-color--2;
+  }
+}
+
+.p-contact__info {
+  margin-block-start: rem(18);
+  padding-inline: rem(10);
+  font-size: rem(13);
+  letter-spacing: rem(0.65);
+  text-align: center;
+  @include mq("m") {
+    margin-block-start: rem(41);
+    font-size: rem(16);
+    letter-spacing: rem(0.8);
+  }
+}
+.p-contact__form {
+  margin-block-start: rem(32);
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(36);
+  @include mq("m") {
+    margin-block-start: rem(20);
+    row-gap: rem(19);
+  }
+}
+.p-contact__form-row {
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(2);
+  @include mq("m") {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+.p-contact__form-head {
+  display: flex;
+  align-items: center;
+  column-gap: rem(8);
+  @include mq("m") {
+    margin-block-start: rem(10);
+    width: rem(200);
+    flex-shrink: 0;
+  }
+}
+
+.p-contact__form-tag {
+  font-size: rem(12);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: rem(1.2);
+  color: $main-color-1;
+  border-radius: 8px;
+  border: 1px solid currentColor;
+  margin-block-start: rem(-2);
+  padding-block-start: rem(3);
+  padding-block-end: rem(1);
+  padding-inline-start: rem(12);
+  padding-inline-end: rem(10);
+}
+.p-contact__form-body {
+  width: 100%;
+}
+.p-contact__form-text {
+  width: 100%;
+  font-size: rem(20);
+  padding-block-start: rem(20);
+  padding-block-end: rem(15);
+  padding-inline: rem(16);
+  border-radius: 8px;
+  border: 0px solid #d5d5db;
+  background: $base-color-1;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.05);
+  &::placeholder {
+    font-weight: 300;
+    opacity: 0.4;
+    line-height: 1.6;
+  }
+  &:focus {
+    outline: 1px solid $main-color-3;
+  }
+  @include mq("m") {
+    font-size: rem(16);
+  }
+}
+.p-contact__form-textarea {
+  width: 100%;
+  font-size: rem(20);
+  padding-block: rem(13);
+  padding-inline: rem(16);
+  border-radius: 8px;
+  border: 0px solid #d5d5db;
+  background: $base-color-1;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.05);
+  resize: vertical;
+  height: rem(188);
+  &::placeholder {
+    font-weight: 300;
+    opacity: 0.4;
+    line-height: 1.6;
+  }
+  &:focus {
+    outline: 1px solid $main-color-3;
+  }
+  @include mq("m") {
+    font-size: rem(16);
+  }
+}
+.p-contact__form-privacy {
+  text-align: center;
+  margin-block-start: rem(-15);
+  @include mq("m") {
+    margin-block-start: rem(-20);
+  }
+}
+
+.p-contact__form-input {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  clip: rect(0, 0, 0, 0);
+  overflow: hidden;
+
+  &:checked {
+    + .p-contact__form-checkbox-text {
+      &::after {
+        opacity: 1;
+      }
+    }
+  }
+  &:focus-visible + .p-contact__form-checkbox-text::before {
+    outline: 1px solid $main-color-3;
+    border: none;
+    opacity: 1;
+  }
+}
+.p-contact__form-checkbox-text {
+  position: relative;
+  font-size: rem(14);
+  padding-inline-start: rem(34);
+  a {
+    text-decoration: underline;
+    &:focus {
+      outline: 1px solid $main-color-3;
+    }
+  }
+  &::before {
+    content: "";
+    position: absolute;
+    width: rem(30);
+    height: rem(30);
+    border-radius: 4px;
+    border: 1px solid #000;
+    opacity: 0.5;
+    background: #fff;
+    top: rem(-8);
+    left: rem(-1);
+    @media (any-hover: hover) {
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+  &::after {
+    content: "✓";
+    position: absolute;
+    font-size: rem(16);
+    top: rem(-6);
+    left: rem(8);
+    opacity: 0;
+    transition: opacity 0.1s;
+  }
+  @include mq("m") {
+    padding-inline-start: 0;
+    padding-inline-end: rem(66);
+    &::before {
+      width: rem(19);
+      height: rem(19);
+      top: rem(-3);
+      left: rem(-25);
+    }
+    &::after {
+      font-size: rem(14);
+      top: rem(-6);
+      left: rem(-20);
+    }
+  }
+}
+.p-contact__form-submit {
+  margin-block-start: rem(-6);
+  text-align: center;
+  @include mq("m") {
+    margin-block-start: rem(13);
+  }
+}
+.p-contact__form-submit-button {
+  padding-block-start: rem(14);
+  padding-block-end: rem(10);
+  padding-inline-start: rem(34);
+  padding-inline-end: rem(34);
+  font-weight: 700;
+  letter-spacing: rem(0.8);
+  color: $color-2;
+  border-radius: 8px;
+  background: linear-gradient(264deg, $main-color-6 -3.85%, $main-color-5 74.17%);
+  transition: color 0.3s, background 0.3s;
+  &:focus {
+    outline: 1px solid $main-color-3;
+  }
+  @media (any-hover: hover) {
+    &:hover {
+      color: $color-2;
+      background: $main-color-2;
+      cursor: pointer;
+    }
+  }
+}

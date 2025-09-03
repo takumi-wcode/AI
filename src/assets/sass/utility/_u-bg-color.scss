@@ -1,0 +1,23 @@
+@use "global" as *;
+
+.u-bg--green {
+  background: $main-color-6;
+}
+
+.u-bg--light-orange {
+  background: $main-color-3;
+}
+
+.u-bg--red {
+  background: $main-color-1;
+}
+.u-bg--ywllow {
+  background: $main-color-2;
+  letter-spacing: normal;
+}
+.u-bg--dark-green {
+  background: $main-color-5;
+}
+.u-bg--orange {
+  background: $main-color-4;
+}

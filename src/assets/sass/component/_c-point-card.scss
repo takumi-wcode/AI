@@ -1,0 +1,100 @@
+@use "global" as *;
+
+.c-point-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  row-gap: rem(18);
+  padding-block-start: rem(20);
+  padding-block-end: rem(18);
+  padding-inline: rem(10);
+  background: $base-color-1;
+  border-radius: 8px;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.05);
+  &::after {
+    content: "";
+    position: absolute;
+    background: url("../img/accordion-card-line.webp") no-repeat center center / contain;
+    width: rem(14);
+    height: rem(35);
+    left: 50%;
+    bottom: rem(-32);
+    translate: -50% 0;
+    @include layer(z-index_-1);
+  }
+  &:nth-last-child(1) {
+    &::before {
+      content: "";
+      position: absolute;
+      background: url("../img/accordion-arrow-icon.webp") no-repeat center center / contain;
+      width: rem(32);
+      height: rem(16);
+      left: 50%;
+      bottom: rem(-47);
+      translate: -50% 0;
+    }
+  }
+  @include mq("m") {
+    flex-direction: row;
+    align-items: center;
+    column-gap: rem(24);
+    padding-block: rem(20);
+    padding-inline: rem(20);
+    &::after {
+      width: rem(14);
+      height: rem(38);
+      left: 50%;
+      bottom: rem(-35);
+      translate: -50% 0;
+      @include layer(z-index_-1);
+    }
+  }
+}
+.c-point-card__label {
+  display: grid;
+  align-items: center;
+  grid-template-columns: rem(52) 1fr;
+  border-radius: 30px;
+  padding-block: rem(4);
+  padding-inline: rem(4.5);
+  @include mq("m") {
+    flex-basis: rem(320);
+    height: rem(60);
+    flex-shrink: 0;
+    padding-inline: rem(5);
+  }
+}
+.c-point-card__label-icon {
+  background: $base-color-1;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  width: rem(52);
+  display: grid;
+  place-items: center;
+  img {
+    width: rem(39);
+    height: rem(40);
+  }
+}
+.c-point-card__label-text {
+  font-size: rem(18);
+  font-weight: 900;
+  line-height: 1.8;
+  letter-spacing: rem(0.9);
+  color: $color-2;
+  text-align: center;
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: rem(1);
+  }
+}
+.c-point-card__text {
+  font-size: rem(14);
+  letter-spacing: rem(0.7);
+  @include mq("m") {
+    font-size: max(10px, rem(14));
+    flex-basis: auto;
+  }
+}

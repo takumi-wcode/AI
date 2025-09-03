@@ -1,0 +1,156 @@
+@use "global" as *;
+
+.p-worries {
+  @include mq("m") {
+    background: url("../img/nayami-background-pc.webp") no-repeat center / cover;
+    background-size: 100% min(752px, 100%);
+    width: 100%;
+  }
+}
+.p-worries__inner {
+  padding-block-start: rem(55);
+  padding-inline: rem(22) rem(20);
+  background-color: $bg-color;
+  @include mq("m") {
+    display: contents;
+    background: none;
+  }
+}
+.p-worries__title {
+  text-align: center;
+  font-size: rem(22);
+  font-weight: 700;
+  line-height: 1.8;
+  letter-spacing: rem(1.1);
+  @include mq("m") {
+    font-size: rem(32);
+    letter-spacing: rem(1.6);
+    padding-block-start: rem(107);
+  }
+}
+.p-worries__title--orange {
+  color: $main-color-4;
+}
+.p-worries__contents {
+  margin-block-start: rem(30);
+  display: flex;
+  flex-direction: column;
+  @include mq("m") {
+    margin-block-start: rem(71);
+    display: grid;
+    grid-template-columns: rem(335) rem(228) rem(359);
+    justify-content: center;
+  }
+}
+.p-worries__content {
+  margin-inline: auto;
+  &:nth-of-type(1) {
+    background: url("../img/hukidasi-1-sp.webp") no-repeat center/ contain;
+    order: 1;
+    width: rem(242);
+    height: rem(240);
+    .p-worries__content-text {
+      padding-block-start: rem(40);
+      padding-inline-start: rem(8);
+    }
+    @include mq("m") {
+      margin-inline: 0 auto;
+      background: url("../img/hukidasi-1.webp") no-repeat center/ contain;
+      width: rem(235);
+      height: rem(232);
+      margin-block-start: rem(11);
+      .p-worries__content-text {
+        padding-block-start: rem(43);
+        padding-inline-start: rem(8);
+      }
+    }
+  }
+  &:nth-of-type(2) {
+    background: url("../img/hukidasi-2-sp.webp") no-repeat center/ contain;
+    order: 3;
+    width: rem(230);
+    height: rem(267);
+    margin-block-start: rem(-42);
+    .p-worries__content-text {
+      padding-block-start: rem(34);
+      padding-inline-start: rem(4);
+    }
+    @include mq("m") {
+      background: url("../img/hukidasi-2.webp") no-repeat center/ contain;
+      width: rem(228);
+      height: rem(266);
+      order: 2;
+      .p-worries__content-text {
+        padding-block-start: rem(40);
+        padding-inline-start: rem(4);
+      }
+    }
+  }
+  &:nth-of-type(3) {
+    background: url("../img/hukidasi-3-sp.webp") no-repeat center/ contain;
+    order: 2;
+    width: rem(240);
+    height: rem(250);
+    margin-block-start: rem(-26);
+    .p-worries__content-text {
+      padding-block-start: rem(37);
+      padding-inline-start: rem(20);
+    }
+    @include mq("m") {
+      margin-inline: auto 0;
+      background: url("../img/hukidasi-3.webp") no-repeat center/ contain;
+      width: rem(238);
+      height: rem(245);
+      order: 3;
+      margin-block-start: rem(12);
+      .p-worries__content-text {
+        padding-block-start: rem(42);
+        padding-inline-start: rem(6);
+      }
+    }
+  }
+}
+
+.p-worries__content-text {
+  text-align: center;
+  font-size: rem(18);
+  letter-spacing: rem(0.9);
+  @include mq("m") {
+    font-size: max(10px, rem(16));
+    letter-spacing: rem(0.8);
+  }
+}
+.p-worries__content-text--orange {
+  color: $main-color-4;
+  font-weight: 700;
+}
+.p-worries__content-img-wrapper {
+  margin-block-start: calc(-3px / 375px * 100%);
+  background: url("../img/nayami-background-sp.webp") no-repeat top center/ cover;
+  background-size: 100% 100%;
+  width: 100%;
+  height: rem(182);
+  @include mq("m") {
+    display: contents;
+    background: none;
+  }
+}
+.p-worries__content-img {
+  display: block;
+  object-fit: cover;
+  text-align: center;
+  img {
+    margin-block-start: rem(-23);
+    max-width: 244px;
+    translate: -9px 0;
+    width: calc(244px / 375px * 100%);
+  }
+  @include mq("m") {
+    img {
+      margin-block-start: rem(-35);
+      translate: 0 rem(-52);
+      width: rem(438);
+      max-width: 438px;
+    }
+  }
+}

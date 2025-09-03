@@ -1,0 +1,28 @@
+@use "global" as *;
+
+.c-section-logos--l {
+  display: flex;
+  align-items: center;
+  gap: rem(3);
+  letter-spacing: rem(0.8);
+  justify-content: center;
+  @include mq("m") {
+    justify-content: flex-start;
+    gap: rem(6);
+  }
+}
+.c-section-logos__logo--l {
+  aspect-ratio: 1;
+  width: rem(40);
+
+  @include mq("m") {
+    width: rem(57);
+  }
+}
+.c-section-logos__title--l {
+  width: rem(144);
+  @include mq("m") {
+    width: rem(204);
+  }
+}
+

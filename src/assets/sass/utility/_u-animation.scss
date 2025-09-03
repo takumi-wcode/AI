@@ -1,0 +1,58 @@
+@use "global" as *;
+
+.u-animation__slideIn-left {
+  opacity: 0;
+  translate: 0 30px;
+  transition: opacity 0.5s, translate 0.5s;
+  &.js-show {
+    opacity: 1;
+    translate: 0;
+  }
+  @include mq("m") {
+    opacity: 0;
+    translate: -1000px 0;
+    transition: opacity 0.5s, translate 0.5s;
+    &.js-show {
+      opacity: 1;
+      translate: 0;
+    }
+  }
+}
+.u-animation__slideIn-right {
+  opacity: 0;
+  translate: 0 30px;
+  transition: opacity 0.5s, translate 0.5s;
+  &.js-show {
+    opacity: 1;
+    translate: 0;
+  }
+  @include mq("m") {
+    opacity: 0;
+    translate: 1000px 0;
+    transition: opacity 0.5s, translate 0.5s;
+    &.js-show {
+      opacity: 1;
+      translate: 0;
+    }
+  }
+}
+
+.u-animation-fadeIn {
+  opacity: 0;
+  translate: 0 30px;
+  transition: opacity 0.5s, translate 0.5s;
+  &.js-show {
+    opacity: 1;
+    translate: 0;
+  }
+}
+
+.u-animation-ScaleIn {
+  opacity: 0;
+  scale: 0.8;
+  transition: opacity 0.5s, scale 0.5s;
+  &.js-show {
+    opacity: 1;
+    scale: 1;
+  }
+}

@@ -1,0 +1,8 @@
+@use "global" as *;
+
+.l-inner {
+  padding-inline: rem(20);
+  @include mq("m") {
+    padding-inline: rem(40);
+  }
+}

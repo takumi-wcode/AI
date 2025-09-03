@@ -1,0 +1,53 @@
+@use "global" as *;
+.c-flex-img-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  @include mq("m") {
+    column-gap: rem(18);
+  }
+}
+.c-flex-img-row--2 {
+  @include mq("m") {
+    column-gap: rem(10);
+  }
+}
+.c-flex-img-row__text {
+  font-size: rem(18);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: rem(0.9);
+  background: url("../img/support-hukidashi-orange.webp") no-repeat center center / contain;
+  width: rem(211);
+  height: rem(186);
+  padding-block-start: rem(35);
+  padding-inline-end: rem(22);
+  text-align: center;
+  @include mq("m") {
+    font-size: rem(20);
+    letter-spacing: rem(1);
+    width: rem(254);
+    height: rem(223);
+    padding-block-start: rem(40);
+    padding-inline-end: rem(22);
+  }
+}
+.c-flex-img-row__text--2 {
+  @include mq("m") {
+    translate: rem(-8) 0;
+    padding-block-start: rem(57);
+    padding-inline-end: rem(22);
+  }
+}
+
+.c-flex-img-row__img {
+  img {
+    aspect-ratio: 1;
+    width: rem(86);
+  }
+  @include mq("m") {
+    img {
+      width: rem(116);
+    }
+  }
+}

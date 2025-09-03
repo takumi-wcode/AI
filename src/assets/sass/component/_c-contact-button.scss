@@ -1,0 +1,29 @@
+@use "global" as *;
+.c-contact-button {
+  display: grid;
+  place-items: center;
+  align-items: center;
+  font-size: rem(16);
+  font-weight: 700;
+  color: $main-color-5;
+  background-color: $color-2;
+  line-height: 1;
+  letter-spacing: 0.8px;
+  border: 1px solid $main-color-5;
+  border-radius: 8px;
+  padding-block: rem(23) rem(15);
+  padding-inline: rem(33);
+  transition: background 0.2s;
+  @media (any-hover: hover) {
+    &:hover {
+      background: $main-color-2;
+    }
+  }
+}
+.c-contact-button--green {
+  color: $color-2;
+  line-height: 2;
+  border: none;
+  background: linear-gradient(264deg, $main-color-6 -3.85%, $main-color-5 74.17%);
+  padding-block: rem(12);
+}

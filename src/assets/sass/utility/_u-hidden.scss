@@ -1,0 +1,13 @@
+@use "global" as *;
+
+.u-m-hidden {
+  @include mq("m") {
+    display: none;
+  }
+}
+
+.u-xl-hidden {
+  @include mq("xl") {
+    display: none;
+  }
+}

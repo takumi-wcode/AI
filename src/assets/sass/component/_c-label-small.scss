@@ -1,0 +1,16 @@
+@use "global" as *;
+
+.c-label-small {
+  text-align: center;
+  color: $color-2;
+  border-radius: 30px;
+  font-size: rem(16);
+  font-weight: 900;
+  font-family: $font-family-jp;
+  letter-spacing: rem(0.8);
+  line-height: 1.8;
+  padding-block-start: rem(11);
+  padding-block-end: rem(11);
+  text-box-trim: trim-both;
+  text-box-edge: cap alphabetic;
+}

@@ -1,0 +1,15 @@
+@use "global" as *;
+
+.u-m-display {
+  display: none;
+  @include mq("m") {
+    display: inline-block;
+  }
+}
+
+.u-xl-display {
+  display: none;
+  @include mq("xl") {
+    display: inline-block;
+  }
+}

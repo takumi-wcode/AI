@@ -1,0 +1,28 @@
+@use "global" as *;
+
+.p-cta {
+  background: linear-gradient(267deg, $main-color-6 10.29%, $main-color-5 100%);
+  padding-block-start: rem(41);
+  padding-block-end: rem(25);
+  @include mq("m") {
+    padding-block-start: rem(62);
+    padding-block-end: rem(45);
+  }
+}
+.p-cta__inner {
+  text-align: center;
+  max-width: rem(375);
+  margin-inline: auto;
+  @include mq("m") {
+    padding-inline: rem(20);
+    max-width: rem(440);
+  }
+}
+
+
+.p-cta__button {
+  margin-block-start: rem(5);
+  @include mq("m") {
+    margin-block-start: rem(6);
+  }
+}

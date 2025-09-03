@@ -1,0 +1,14 @@
+@use "global" as *;
+
+.c-label {
+  text-align: center;
+  color: $color-2;
+  border-radius: 20px;
+  font-size: rem(20);
+  font-family: $font-family-en;
+  font-weight: 900;
+  letter-spacing: rem(1);
+  line-height: 1;
+  padding-block-start: rem(11);
+  padding-block-end: rem(9);
+}

@@ -1,0 +1,13 @@
+@use "global" as *;
+
+.u-font-700 {
+  font-weight: 700;
+}
+.u-font-900 {
+  font-weight: 900;
+}
+
+.u-font-normal {
+  font-size: rem(16);
+  letter-spacing: rem(0.8);
+}

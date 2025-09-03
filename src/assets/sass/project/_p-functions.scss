@@ -1,0 +1,107 @@
+@use "global" as *;
+
+.p-functions {
+  padding-block-start: rem(53);
+  padding-block-end: rem(49);
+  background: $base-color--2;
+  @include mq("m") {
+    padding-block-start: rem(107);
+    padding-block-end: rem(100);
+  }
+}
+
+.p-functions__heading {
+  margin-block-start: rem(30);
+  text-align: center;
+  @include mq("m") {
+    margin-block-start: rem(37);
+  }
+}
+
+.p-functions__heading-primary {
+  margin-block-start: rem(6);
+  font-size: rem(22);
+  font-weight: 900;
+  line-height: 1.8;
+  letter-spacing: rem(1.1);
+  font-family: $font-family-en;
+  @include mq("m") {
+    margin-block-start: rem(13);
+    font-size: rem(28);
+    letter-spacing: rem(1.4);
+  }
+}
+.p-functions__cards {
+  max-width: 1000px;
+  margin-inline: auto;
+  margin-block-start: rem(32);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(rem(300), 1fr));
+  place-items: center;
+  column-gap: rem(20);
+  row-gap: rem(48);
+  @include mq("m") {
+    margin-block-start: rem(40);
+    column-gap: rem(50);
+    row-gap: rem(39);
+  }
+}
+.p-functions__card {
+  max-width: 300px;
+  height: 100%;
+  padding-block: rem(24);
+  padding-inline: rem(30);
+  background: $base-color-1;
+  border-radius: 8px;
+  box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.05);
+  @include mq("m") {
+  }
+}
+.p-functions__card-img {
+  text-align: center;
+  img {
+    width: rem(112);
+  }
+}
+.p-functions__card-label {
+  margin-block-start: rem(24);
+}
+.p-functions__card-text {
+  margin-block-start: rem(18);
+  letter-spacing: rem(0.8);
+}
+.p-functions__button-warapper {
+  display: none;
+  @include mq("m") {
+    display: block;
+    text-align: center;
+    margin-block-start: rem(38);
+  }
+}
+.p-functions__button {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: rem(0.8);
+  column-gap: rem(20);
+  color: $main-color-5;
+  border-radius: 8px;
+  border: 1px solid currentColor;
+  background: $color-2;
+  padding-block-start: rem(18);
+  padding-block-end: rem(12);
+  padding-inline-start: rem(37);
+  padding-inline-end: rem(32);
+  svg {
+    width: rem(14);
+    height: rem(23);
+    translate: 0 rem(-2);
+  }
+  transition: background 0.2s;
+  @media (any-hover: hover) {
+    &:hover {
+      background: $main-color-2;
+    }
+  }
+}

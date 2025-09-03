@@ -1,0 +1,19 @@
+@use "global" as *;
+.l-fv__wrapper {
+  display: contents;
+
+  @include mq("m") {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+  }
+  @include mq("m") {
+    height: rem(693);
+  }
+}
+
+.l-fv__tittle {
+  flex-shrink: 0;
+}
+.l-fv__contents {
+}
